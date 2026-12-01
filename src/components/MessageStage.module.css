@@ -1,0 +1,163 @@
+.stage {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0 auto;
+  padding: 22px 28px 44px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.bokeh span {
+  position: absolute;
+  border-radius: 50%;
+}
+
+.bokeh span:nth-child(1) {
+  left: 20px;
+  top: 68px;
+  width: 70px;
+  height: 70px;
+  background: rgba(243, 210, 150, 0.18);
+  filter: blur(10px);
+}
+
+.bokeh span:nth-child(2) {
+  right: 26px;
+  top: 138px;
+  width: 46px;
+  height: 46px;
+  background: rgba(243, 210, 150, 0.16);
+  filter: blur(8px);
+}
+
+.bokeh span:nth-child(3) {
+  right: 70px;
+  top: 48px;
+  width: 26px;
+  height: 26px;
+  background: rgba(255, 230, 180, 0.22);
+  filter: blur(5px);
+}
+
+.tree {
+  position: relative;
+  width: 176px;
+  height: auto;
+  margin-top: 10px;
+}
+
+.title {
+  margin-top: 6px;
+  font-family: var(--serif);
+  font-size: 31px;
+  font-style: italic;
+  font-weight: 600;
+  line-height: 1.1;
+  color: var(--gold-light);
+}
+
+.text {
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-family: var(--serif);
+  font-size: 19.5px;
+  font-weight: 500;
+  line-height: 1.45;
+  text-wrap: pretty;
+}
+
+.closing {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--serif);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--gold-light);
+}
+
+.closing::before,
+.closing::after {
+  content: "";
+  flex-shrink: 0;
+  width: 26px;
+  height: 1px;
+  background: var(--gold);
+}
+
+.signature {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.signOff {
+  font-size: 13px;
+  color: var(--text-soft);
+}
+
+.signed {
+  display: inline-block;
+  padding: 0 14px;
+  font-family: var(--script);
+  font-size: 44px;
+  line-height: 1.2;
+  color: var(--gold-light);
+  clip-path: inset(-10px 100% -10px 0);
+  animation: sign 1.5s ease-in-out 2.9s forwards;
+}
+
+@keyframes sign {
+  to {
+    clip-path: inset(-10px 0 -10px 0);
+  }
+}
+
+.continue {
+  margin-top: 22px;
+}
+
+@media (min-width: 1024px) {
+  .stage {
+    max-width: 680px;
+    justify-content: center;
+    padding: 32px 28px;
+  }
+
+  .tree {
+    width: 200px;
+  }
+
+  .title {
+    font-size: 42px;
+  }
+
+  .text {
+    font-size: 22px;
+  }
+
+  .closing {
+    font-size: 26px;
+  }
+
+  .continue {
+    max-width: 400px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .signed {
+    clip-path: none;
+    animation: none;
+  }
+}

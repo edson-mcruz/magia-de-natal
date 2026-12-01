@@ -1,0 +1,20 @@
+# Dependências e build
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.vercel/
+
+# Configuração local: contém a lista de destinatários
+names.txt
+recipients.local.json
+.env
+.env.*
+!.env.example
+
+# Arquivos gerados
+output/
+
+.DS_Store
+*.log

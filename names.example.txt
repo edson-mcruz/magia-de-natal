@@ -1,0 +1,5 @@
+# Um nome por linha. Linhas vazias e iniciadas por # são ignoradas.
+# Copie para names.txt e rode: npm run dev:add-recipients
+João
+Ana
+Carlos

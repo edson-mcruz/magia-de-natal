@@ -1,0 +1,56 @@
+{
+  "senderName": "Edson",
+  "site": {
+    "title": "Uma surpresa para você!",
+    "description": "Uma surpresa de Natal preparada especialmente para você."
+  },
+  "scratch": {
+    "eyebrow": "Uma surpresa para você",
+    "greeting": "Olá, {name}!",
+    "question": "Vamos descobrir o que 2027 reserva para você?",
+    "intro": "Os astros, o Polo Norte e uma *equipe altamente qualificada* prepararam algumas previsões especialmente para você.",
+    "cardLabel": "Previsões oficiais",
+    "cardTitle": "2027",
+    "hintTouch": "Passe o dedo aqui para raspar e revelar!",
+    "hintMouse": "Clique e arraste para raspar e revelar!",
+    "skipTouch": "Prefere não raspar? Revelar com um toque",
+    "skipMouse": "Prefere não raspar? Revelar com um clique",
+    "progressIdle": "Raspe para revelar",
+    "progressActive": "{percent}% raspado",
+    "progressDone": "Revelado!",
+    "continueButton": "Continuar"
+  },
+  "message": {
+    "title": "E por falar em novos começos...",
+    "paragraphs": [
+      "{name}, que neste Natal você possa celebrar as coisas que realmente importam: as pessoas que fazem parte da sua vida, os momentos compartilhados e as pequenas alegrias do caminho.",
+      "Que 2027 traga novas oportunidades, conquistas, saúde e muitos motivos para sorrir.",
+      "Que seja um ano extraordinário!"
+    ],
+    "closing": "Feliz Natal e um excelente Ano Novo!",
+    "signOff": "Com carinho,",
+    "signature": "{sender}",
+    "continueButton": "Gerar meu certificado de 2027"
+  },
+  "certificate": {
+    "eyebrow": "Documento emitido",
+    "title": "Seu certificado oficial chegou",
+    "description": "Assinado pelo Papai Noel e carimbado pelo Departamento Oficial do Polo Norte.",
+    "loading": "Preparando seu certificado...",
+    "error": "Não foi possível gerar o certificado.",
+    "retryButton": "Tentar novamente",
+    "saveButton": "Salvar meu certificado",
+    "savedTitle": "Certificado salvo!",
+    "savedText": "Agora você tem uma autorização oficial para fazer de 2027 um ano extraordinário!",
+    "saveAgainButton": "Salvar novamente",
+    "fileName": "certificado-2027.png"
+  },
+  "home": {
+    "title": "Esta magia é individual",
+    "text": "Aponte a câmera do celular para o QR Code do seu cartão e descubra a surpresa que preparamos para você."
+  },
+  "notFound": {
+    "title": "Este presente não foi encontrado",
+    "text": "O trenó passou por aqui, mas não achou nenhuma surpresa neste endereço. Confira o QR Code do seu cartão e tente escanear novamente."
+  }
+}

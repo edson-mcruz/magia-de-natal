@@ -1,0 +1,21 @@
+{
+  "art": "public/print/card.jpeg",
+  "output": "output/print/magia-de-natal-cartoes.pdf",
+  "perPage": 4,
+  "orientation": "auto",
+  "marginMm": 8,
+  "gapMm": 6,
+  "qr": {
+    "area": "auto",
+    "errorCorrection": "M",
+    "color": "#0B1A33",
+    "background": "none"
+  },
+  "name": {
+    "show": true,
+    "sizePercent": 1.8,
+    "color": "#F3E3C3",
+    "leftPercent": 4,
+    "bottomPercent": 1.5
+  }
+}

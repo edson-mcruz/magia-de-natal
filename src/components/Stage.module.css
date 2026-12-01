@@ -1,0 +1,141 @@
+/* Elementos compartilhados pelas três etapas. */
+
+.main {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+  overflow: clip; /* confetes e partículas não alongam a página */
+  transition:
+    opacity 0.38s ease,
+    transform 0.38s ease;
+}
+
+.main[data-leaving="true"] {
+  opacity: 0;
+  transform: translateY(10px);
+  pointer-events: none;
+}
+
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 3px;
+  background: rgba(238, 244, 248, 0.25);
+}
+
+.dotOn {
+  width: 22px;
+  background: var(--gold);
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.primary,
+.secondary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 54px;
+  padding: 8px 16px;
+  border-radius: 27px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.2s ease;
+}
+
+.primary {
+  border: none;
+  background: var(--gold-fill);
+  color: var(--navy);
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+}
+
+.primary:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+.secondary {
+  border: 1px solid var(--gold);
+  background: rgba(217, 190, 140, 0.12);
+  color: var(--gold-light);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+}
+
+.link {
+  min-height: 44px;
+  padding: 0 16px;
+  border: none;
+  background: none;
+  color: var(--gold);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  cursor: pointer;
+}
+
+.primary:active,
+.secondary:active {
+  transform: scale(0.98);
+}
+
+.primary:focus-visible,
+.secondary:focus-visible,
+.link:focus-visible {
+  outline: 2px solid var(--gold-light);
+  outline-offset: 3px;
+}
+
+@media (hover: hover) {
+  .primary:enabled:hover,
+  .secondary:hover {
+    box-shadow: 0 10px 28px rgba(217, 190, 140, 0.35);
+  }
+}
+
+@media (max-width: 359px) {
+  .primary {
+    font-size: 12.5px;
+    letter-spacing: 1px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .eyebrow {
+    font-size: 12px;
+    letter-spacing: 3.5px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .main {
+    transition: none;
+  }
+}

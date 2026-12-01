@@ -1,0 +1,29 @@
+.tree {
+  opacity: 0;
+  animation: light-up 1.4s ease forwards;
+}
+
+@keyframes light-up {
+  from {
+    opacity: 0;
+    filter: brightness(0.4);
+  }
+  to {
+    opacity: 1;
+    filter: brightness(1);
+  }
+}
+
+.light {
+  animation: twinkle 2.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tree {
+    opacity: 1;
+    animation: none;
+  }
+  .light {
+    animation: none;
+  }
+}

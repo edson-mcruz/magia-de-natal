@@ -1,0 +1,19 @@
+{
+  "header": "Departamento Oficial do Polo Norte",
+  "titleLines": ["Certificado de", "Autorização"],
+  "subtitle": "Para 2027",
+  "certifyText": "Certificamos que",
+  "bodyText": "concluiu 2026 com sucesso e recebeu autorização oficial para:",
+  "authorizations": [
+    "Deixar para trás tudo aquilo que não vale a pena carregar.",
+    "Comer sem contar calorias nas festas de fim de ano.",
+    "Fazer planos ambiciosos em janeiro (mesmo que alguns não saiam do papel durante o ano inteiro)."
+  ],
+  "highlightedAuthorization": "Ter um 2027 extraordinário!",
+  "sealText": "Aprovado para 2027",
+  "signatures": [
+    { "name": "Papai Noel", "role": "Diretor Geral do Polo Norte" },
+    { "name": "{sender}", "role": "Embaixador Oficial de Boas Energias" }
+  ],
+  "footer": "Edição especial · Natal 2026"
+}

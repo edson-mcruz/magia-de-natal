@@ -1,0 +1,46 @@
+{
+  "categories": [
+    {
+      "id": "money",
+      "icon": "wallet",
+      "label": "Dinheiro",
+      "title": "Prosperidade à vista",
+      "phrases": [
+        "Há grandes chances de você ficar rico em 2027. Só falta o universo confirmar a data exata.",
+        "O dinheiro vai entrar com facilidade. O desafio mesmo será convencer ele a ficar na conta.",
+        "Você terá dinheiro suficiente para realizar seus sonhos. O problema será descobrir quanto custam seus sonhos.",
+        "Um PIX inesperado pode surgir no seu caminho. (Este cartão não se responsabiliza pelo remetente).",
+        "Sua conta bancária terá grandes emoções — a boa notícia é que a maioria delas será no azul.",
+        "2027 será o ano de economizar, começando oficialmente depois que passar o mês de janeiro."
+      ]
+    },
+    {
+      "id": "work",
+      "icon": "briefcase",
+      "label": "Trabalho",
+      "title": "Grandes conquistas",
+      "phrases": [
+        "Você terá grandes conquistas. Algumas delas envolverão sobreviver a reuniões que poderiam ter sido um e-mail.",
+        "Seu talento será reconhecido. Só tome cuidado para não resolver tudo rápido demais e ganhar o dobro de demanda.",
+        "O café será forte, os prazos serão vencidos e você vai terminar o ano merecendo férias em dobro.",
+        "Um projeto que parecia impossível vai dar muito certo — e você ainda vai ter o prazer de dizer 'eu avisei'.",
+        "2027 trará ótimas oportunidades profissionais e, com sorte, bem menos imprevistos na sexta-feira à tarde.",
+        "Você vai resolver problemas complexos com tanta calma que o pessoal vai achar que foi mágica."
+      ]
+    },
+    {
+      "id": "luck",
+      "icon": "clover",
+      "label": "Sorte",
+      "title": "Sorte em alta",
+      "phrases": [
+        "Uma grande surpresa está chegando. Ainda não podemos confirmar se é a Mega-Sena, mas mantenha as esperanças.",
+        "Sua sorte estará em alta: sinais verdes no trânsito, filas que andam rápido e encomendas chegando antes do prazo.",
+        "O universo está conspirando a seu favor. Aproveite para tentar aquilo que você adiou o ano inteiro.",
+        "Coisas muito boas vão acontecer quando você menos esperar — provavelmente numa terça-feira aleatória.",
+        "Você vai escapar de pelo menos três furadas em 2027 só na base da intuição e da pura sorte.",
+        "A sorte vai sorrir para você em 2027. A única regra é não esquecer de sorrir de volta."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+.sky,
+.dusk,
+.glow {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+}
+
+.sky {
+  overflow: hidden;
+  background: linear-gradient(180deg, #071226 0%, #0b1a33 48%, #0e2d3c 100%);
+}
+
+.dusk,
+.glow {
+  opacity: 0;
+  transition: opacity 1.2s ease;
+}
+
+.dusk {
+  background: linear-gradient(180deg, #071226 0%, #0b1a33 50%, #1e2230 100%);
+}
+
+.glow {
+  background:
+    radial-gradient(ellipse 80% 45% at 50% 18%, rgba(233, 184, 104, 0.3), rgba(233, 184, 104, 0) 70%),
+    linear-gradient(180deg, rgba(40, 22, 10, 0) 40%, rgba(40, 22, 10, 0.35) 100%);
+}
+
+.sky[data-mood="warm"] .dusk,
+.sky[data-mood="warm"] .glow,
+.sky[data-mood="solemn"] .dusk {
+  opacity: 1;
+}
+
+.sky[data-mood="solemn"] .glow {
+  opacity: 0.8;
+}
+
+.star,
+.snow {
+  position: absolute;
+  width: var(--size);
+  height: var(--size);
+  border-radius: 50%;
+}
+
+.star {
+  background: #f7eed8;
+  animation: twinkle 3.6s ease-in-out infinite;
+}
+
+.snow {
+  top: -12px;
+  background: #fff;
+  will-change: transform;
+}
+
+.driftRight {
+  animation: drift-right linear infinite;
+}
+
+.driftLeft {
+  animation: drift-left linear infinite;
+}
+
+@keyframes drift-right {
+  to {
+    transform: translate3d(28px, calc(100vh + 30px), 0);
+  }
+}
+
+@keyframes drift-left {
+  to {
+    transform: translate3d(-22px, calc(100vh + 30px), 0);
+  }
+}
+
+@media (min-width: 1024px) {
+  .sky {
+    background:
+      radial-gradient(ellipse 50% 60% at 75% 50%, rgba(28, 82, 98, 0.5), rgba(28, 82, 98, 0) 70%),
+      linear-gradient(180deg, #071226 0%, #0b1a33 50%, #0e2d3c 100%);
+  }
+
+  .sky[data-mood="solemn"] .glow {
+    opacity: 1;
+    background: radial-gradient(ellipse 50% 55% at 66% 50%, rgba(233, 184, 104, 0.22), rgba(233, 184, 104, 0) 70%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .star,
+  .snow {
+    animation: none;
+  }
+  /* Sem queda, os flocos ficam espalhados pela tela. */
+  .snow:nth-child(odd) {
+    top: 30%;
+  }
+  .snow:nth-child(even) {
+    top: 75%;
+  }
+}
