@@ -8,6 +8,18 @@ Uma experiência digital de Natal acessada por QR Codes impressos em cartões. C
 
 O projeto tem duas partes: a **aplicação web** (Next.js) e uma **ferramenta local** que monta os cartões em folhas A4, prontas para imprimir. Destinatários, textos, previsões e arte são arquivos de configuração. Não é preciso alterar o código.
 
+## Demonstração
+
+O cartão impresso, com o QR Code de cada pessoa:
+
+<img src="docs/cartao.jpg" alt="Cartão de Natal com uma árvore iluminada e um QR Code na caixa de presente" width="320">
+
+A experiência que se abre ao escanear:
+
+https://github.com/user-attachments/assets/4b908106-cc2e-4deb-b5ee-0450a645e48e
+
+> O QR Code desta imagem é ilustrativo e leva a este repositório.
+
 ## Sumário
 
 - [Começo rápido](#começo-rápido)
@@ -289,6 +301,7 @@ Para reaproveitar o projeto em outro ano, procure por `2026` e `2027` na pasta `
 
 ```text
 content/              textos da experiência, previsões e certificado
+docs/                 imagem usada neste README
 public/print/         arte do cartão
 print.config.json     parâmetros de impressão
 names.txt             nomes dos destinatários (ignorado pelo Git)
