@@ -14,11 +14,11 @@ O cartão impresso, com o QR Code de cada pessoa:
 
 <img src="docs/cartao.jpg" alt="Cartão de Natal com uma árvore iluminada e um QR Code na caixa de presente" width="320">
 
+> O QR Code desta imagem é ilustrativo e leva a este repositório.
+
 A experiência que se abre ao escanear:
 
 https://github.com/user-attachments/assets/4b908106-cc2e-4deb-b5ee-0450a645e48e
-
-> O QR Code desta imagem é ilustrativo e leva a este repositório.
 
 ## Sumário
 
